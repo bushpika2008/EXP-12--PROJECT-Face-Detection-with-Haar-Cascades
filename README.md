@@ -212,7 +212,8 @@ else:
 
 ### III) Object Detection with Labels
 
-![Uploading image.png…]()
+<img width="943" height="462" alt="Screenshot 2026-11-30 225035" src="https://github.com/user-attachments/assets/fe0de45b-ca5f-4057-83a0-4631d983dd67" />
+
 
 
 ## Result
