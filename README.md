@@ -196,22 +196,24 @@ else:
 
 ### I) ROI Segmentation :
 
-<img width="451" height="456" alt="image" src="https://github.com/user-attachments/assets/3221261c-9838-48e0-8fc1-9ba18eccb13b" />
-<img width="356" height="430" alt="image" src="https://github.com/user-attachments/assets/2df65e83-1f0e-47a5-867c-c5f0d2bbf2dc" />
+<img width="416" height="402" alt="image" src="https://github.com/user-attachments/assets/7fb72477-f498-4f76-ad80-ebc30577e3ad" />
+
+<img width="320" height="410" alt="image" src="https://github.com/user-attachments/assets/352de23e-ca94-4137-9c9b-b9c88364f23d" />
 
 
 ### II) Handwriting Detection
 
-<img width="562" height="317" alt="image" src="https://github.com/user-attachments/assets/eea1ded5-b620-42f9-a721-c44fa35f5800" />
+<img width="652" height="265" alt="image" src="https://github.com/user-attachments/assets/b623d887-75dd-4385-8898-9744821605d6" />
 
-<img width="607" height="322" alt="image" src="https://github.com/user-attachments/assets/f34c3995-a5fd-4472-978a-58c68d92052b" />
+<img width="782" height="297" alt="image" src="https://github.com/user-attachments/assets/b846144e-fc76-466b-bebf-c74b120f8226" />
 
-<img width="576" height="327" alt="image" src="https://github.com/user-attachments/assets/f1ac86ee-c40b-4d80-bfe5-aaf311525efa" />
+<img width="675" height="272" alt="image" src="https://github.com/user-attachments/assets/1b3ab1ef-7484-4909-a69f-6bff21d97e19" />
 
 
 ### III) Object Detection with Labels
 
-<img width="795" height="490" alt="image" src="https://github.com/user-attachments/assets/21c11305-180c-4035-962c-18d43932f087" />
+![Uploading image.png…]()
+
 
 ## Result
 
